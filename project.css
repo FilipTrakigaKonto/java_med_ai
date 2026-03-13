@@ -1,0 +1,37 @@
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+canvas {
+    border: 2px solid black;
+}
+
+.menu {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.92);
+}
+
+.menu.hidden {
+    display: none;
+}
+
+.menu-card {
+    text-align: center;
+}
+
+.menu-card button {
+    margin: 6px;
+    padding: 8px 16px;
+    font-size: 16px;
+}
+
+.hint {
+    margin-top: 8px;
+    font-size: 14px;
+    opacity: 0.7;
+}
